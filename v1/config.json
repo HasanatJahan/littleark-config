@@ -1,0 +1,7 @@
+{
+  "schemaVersion": "1.0",
+  "ks_notifications": false,
+  "ks_location": false,
+  "jar_sizes": [10, 50, 75, 100],
+  "whimsy_disabled_keys": []
+}
